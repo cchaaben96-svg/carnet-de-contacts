@@ -28,3 +28,4 @@ Auto-évaluation
 Conclusion
 
 Ce projet nous a permis de découvrir GitHub et d’apprendre à travailler en équipe, utiliser les branches et résoudre les conflits.
+contibution de nour balti
